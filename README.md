@@ -201,7 +201,3 @@ Se espera que el estudiante proponga una solución orientada a objetos donde:
 •	se utilicen métodos get para consultar información privada, 
 •	se calculen resultados del inventario, 
 •	y se muestre una salida clara y profesional.
-
-
- 
-Link: 
